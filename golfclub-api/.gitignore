@@ -1,0 +1,32 @@
+# Ignore Maven target build folder
+/target/
+
+# Ignore IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore test coverage reports
+/coverage/
+*.exec
+
+# Ignore compiled class files
+*.class
+
+# Ignore environment configs (if used)
+/.env
+.env.*
+
+# Ignore Docker build artifacts
+docker-compose.override.yml
